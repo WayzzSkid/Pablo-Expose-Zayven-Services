@@ -1,2 +1,7 @@
 # Pablo-Expose-Zayven-Services
-Pablo Expose
+Pablo, the guy knowing for skidding reload backend, a month or 2 ago he gifted me an backend for an promo of his services, i said sure, the next day, i see the backend is on github, ithough nothing of it, i looked at his launchers and i saw theese little bubbles and color ways
+<img width="1213" height="682" alt="image" src="https://github.com/user-attachments/assets/1103766b-ba5e-4062-bc5f-c50c02d9d4d3" />
+<img width="152" height="48" alt="image" src="https://github.com/user-attachments/assets/837496cc-36a1-4b12-a6be-ff8645552929" />
+<img width="239" height="81" alt="image" src="https://github.com/user-attachments/assets/05658ca6-434d-423e-bab6-5ccae00d049e" />
+
+there were other launcher, but ofc they were deleted, not x and modded told me to fix an launcher of pablo, i tested it and i saw sketchy stuff on the leaderboard like: Wins Kills, did u ever see an projedct with that? no. a kid named karl (the owner of gilded ) told not x, pablo sold him the helix backend. ive confronted pablo, but ofc he thinks im lying, he had another customer who waited over a month and still didnt recive his products, today i dmed him abt this, and all of a sudded he sees the message of the guy that waited for a month, i told the guy too ask for an refund, cause pablo will surely send him open source github stuff, then the guy i tried to warn sended screenshots to pablo of our chats, thats when i had enough and this is the reason im doing this repo, make sure to check out this gofile link with his launcher in : https://gofile.io/d/1BHZdO
